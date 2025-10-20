@@ -1,6 +1,6 @@
-#### Important Design Patterns Implemented in Python
+### Important Design Patterns Implemented in Python
 
-##### Implemented Design Patterns:
+#### Implemented Design Patterns:
 
 1. Singletone
 2. Factory
